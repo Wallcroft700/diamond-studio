@@ -13,3 +13,67 @@ DATA.projects.push({"slug": "leadoff", "title": "LEADOFF", "year": 2026, "comple
 
 DATA.projects.push({"slug": "gucci", "title": "GUCCI", "year": 2026, "completedDate": "2026-12-19", "dateLabel": "제작 완료", "dateStatus": "verified", "cover": "gucci-l1", "summary": "자수와 방패 포스터 6종 · 모집 안내 1종 · 채팅방 썸네일 3종 · 흑금 에디션 2종", "siteDescription": "유니폼 위에 실로 새긴 두 글자, 구찌클럽의 G와 C입니다.", "overview": "축구 게임에서 시작된 클럽 이름을 야구에서도 이어 왔습니다. 구찌클럽의 두 글자 GC를 유니폼에 달 수 있는 방패로 만들었습니다.", "styles": ["B", "E", "G"], "formats": ["01"], "services": ["Recruitment Campaign", "구찌", "유니폼", "자수"], "gallery": ["gucci-l1", "gucci-l2", "gucci-l3", "gucci-l4", "gucci-E", "gucci-A", "gucci-r", "gucci-room1", "gucci-room2", "gucci-room3", "gucci-gold-L02", "gucci-gold-E"], "galleryCaptions": ["화이트 · 로열 블루", "네이비 · 로열 블루", "블루 · 흰 테두리", "화이트 · 실버", "G와 C를 담은 방패", "클래식 GC", "모집 안내 · 제작 당시 기준", "미니멀", "e스포츠", "유니폼", "블랙 & 골드 · 금사 자수", "블랙 & 골드 · 메탈 방패"], "optional": [], "avatars": [], "brandAssets": [], "colorSystem": [], "credits": "이미지 생성 AI를 활용하고 엠블럼과 모집 정보, 채팅방 그래픽을 별도로 구성했습니다. 컴투스프로야구 V26 유저 클럽을 위한 비공식 작업입니다."});DATA.storyProgress.push("gucci");Object.assign(DATA.images,{"gucci-gold-L02":"assets/gucci-gold-L02.webp","gucci-gold-E":"assets/gucci-gold-E.webp","gucci-l1": "assets/gucci-l1.webp", "gucci-l2": "assets/gucci-l2.webp", "gucci-l3": "assets/gucci-l3.webp", "gucci-l4": "assets/gucci-l4.webp", "gucci-E": "assets/gucci-E.webp", "gucci-A": "assets/gucci-A.webp", "gucci-r": "assets/gucci-r.webp", "gucci-room1": "assets/gucci-room1.webp", "gucci-room2": "assets/gucci-room2.webp", "gucci-room3": "assets/gucci-room3.webp"});Object.assign(DATA.imageSizes,{"gucci-gold-L02":[960,1200],"gucci-gold-E":[960,1200],"gucci-l1": [960, 1200], "gucci-l2": [960, 1200], "gucci-l3": [960, 1200], "gucci-l4": [960, 1200], "gucci-E": [960, 1200], "gucci-A": [960, 1200], "gucci-r": [960, 1020], "gucci-room1": [640, 640], "gucci-room2": [640, 640], "gucci-room3": [640, 640]});DATA.thumbnails["gucci-l1"]="assets/gucci-thumb.webp";
 
+
+if (!DATA.projects.some(p=>p.slug==="cheolbyeok")) {
+DATA.storyProgress.push("cheolbyeok");
+DATA.projects.push({
+  "slug": "cheolbyeok",
+  "title": "철벽",
+  "year": 2026,
+  "completedDate": "2026-12-20",
+  "dateLabel": "제작 완료",
+  "dateStatus": "verified",
+  "cover": "cw-main",
+  "summary": "메인 포스터 1종 · 모집 포스터 5종",
+  "siteDescription": "성벽 모양의 왕관과 포수 마스크, 그리고 미트에 공이 들어가는 한순간.",
+  "overview": "성벽 모양의 왕관을 쓴 포수 마스크 양쪽에 코뿔소를 세웠습니다. 이름은 두 글자, 철벽. 그 이름을 그림으로 옮기는 동안 가장 오래 붙잡고 있던 건 야구공 하나가 미트에 들어가는 순간이었습니다.",
+  "styles": [
+    "N",
+    "C",
+    "G"
+  ],
+  "formats": [
+    "01",
+    "02"
+  ],
+  "services": [
+    "Recruitment Campaign",
+    "Art Direction",
+    "포수 미트",
+    "코뿔소"
+  ],
+  "gallery": [
+    "cw-main",
+    "cw-mask",
+    "cw-wall-a",
+    "cw-wall-b",
+    "cw-catch",
+    "cw-pov"
+  ],
+  "galleryCaptions": [
+    "B-M1 · 코뿔소와 브러시드 실버",
+    "포수 마스크",
+    "강판 충돌 · 근접",
+    "강판 충돌 · 낮은 시점",
+    "측면 포구 · F1",
+    "포수 시점"
+  ],
+  "optional": [],
+  "avatars": [],
+  "brandAssets": [],
+  "colorSystem": [],
+  "credits": "이미지 생성 AI로 시안을 만들고 그래픽과 글자를 별도로 조판했습니다. 모집 조건은 제작 당시 기준입니다."
+});
+Object.assign(DATA.images,{
+  "cw-main": "assets/cheolbyeok/cw-main.webp",
+  "cw-mask": "assets/cheolbyeok/cw-mask.webp",
+  "cw-wall-a": "assets/cheolbyeok/cw-wall-a.webp",
+  "cw-wall-b": "assets/cheolbyeok/cw-wall-b.webp",
+  "cw-catch": "assets/cheolbyeok/cw-catch.webp",
+  "cw-pov": "assets/cheolbyeok/cw-pov.webp",
+  "cw-r36": "assets/cheolbyeok/cw-r36.webp",
+  "cw-r50": "assets/cheolbyeok/cw-r50.webp"
+});
+["cw-main","cw-mask","cw-wall-a","cw-wall-b","cw-catch","cw-pov","cw-r36","cw-r50"].forEach(k=>DATA.imageSizes[k]=[800,1000]);
+DATA.thumbnails["cw-main"]="assets/cheolbyeok/thumb.webp";
+}
