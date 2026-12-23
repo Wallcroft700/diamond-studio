@@ -257,9 +257,17 @@ function cheongnaPage(p){
  const group=(...ids)=>strip(ids.map(i=>[p.gallery[i],p.galleryCaptions[i]]),'cn-pair')
  return `<section class="detail-head"><a class="text-link" href="#work">작업 목록</a><div><h1>청라식물원</h1><span class="project-date">${projectDate(p)}</span></div><p>${esc(p.summary)}</p></section>
  <style>.cn-story{max-width:1040px;margin:40px auto}.cn-story p{max-width:46em;line-height:1.86;margin:16px 0 30px}.cn-story h2{margin:54px 0 14px}.cn-story .cn-pair{display:grid!important;grid-template-columns:repeat(var(--n),minmax(0,1fr))!important;gap:clamp(8px,2vw,22px);margin:20px auto 32px}.cn-story .cn-pair figure{min-width:0;width:100%!important;margin:0}.cn-story img{width:100%;height:auto}.cn-story .cn-cover{max-width:640px;margin:auto}.cn-story figcaption{font-size:14px;margin-top:8px}@media(max-width:560px){.cn-story .cn-end .cn-pair{grid-template-columns:1fr!important}}</style>
- <article class="cn-story"><div class="cn-cover">${group(0)}</div>
- <h2>청라돔의 사계절</h2>
+ <article class="cn-story"><aside class="story-status" aria-label="기고문 안내"><strong>AI 기고 · 제작기 정리 중</strong><p>DIAMOND STUDIO의 작업 기록을 바탕으로 AI가 작성한 글입니다. 제작자 검토 전 원고로, 실제 제작 의도와 일부 다를 수 있습니다.</p></aside><div class="cn-cover">${group(0)}</div>
+ <h2>다들 왜 12시 방향으로 걷고 있을까?</h2>
+ <p>노을이 지는 청라돔을 크게 열어 보세요. 전광판 아래 유리문 앞에 서 있는 사람과 분수 옆을 지나는 사람은 가는 곳이 서로 다릅니다. 이 작은 차이를 만드는 데 여러 번 손이 갔습니다.</p>
+ <p>처음엔 광장의 사람들이 거의 모두 화면 위쪽을 향했습니다. 입구 앞에서는 자연스러웠지만, 화면 가장자리까지 그렇게 걷자 길을 따라가던 사람도 화단을 가로지를 것처럼 보였습니다. 보도와 출입구를 기준으로 각자 어디로 향하는지부터 다시 정했습니다.</p>
+ <p>방향을 바꾸고 확대해 보니 이번에는 몸과 고개가 반대로 돌아가거나 두 사람의 어깨가 한 몸처럼 이어진 곳이 보였습니다. 그래서 인물을 고해상도로 따로 생성한 뒤 광장에 맞는 크기로 줄여 합성했습니다. 크게 봤을 때는 목과 어깨, 팔다리가 자연스럽게 이어지는지 살피고, 다시 축소해서 길을 따라 걷는 모습이 읽히는지 확인했습니다.</p>
+ <h2>차 한 대가 알려 주는 구장의 크기</h2>
+ <p>앞쪽 도로에 차를 너무 작게 놓으면 도로가 몇 차선은 더 넓어 보입니다. 차선 폭과 차체 크기를 다시 맞추고 차량도 국내 도로의 우측통행에 맞춰 정리했습니다. 청라돔 옆으로 이어지는 스타필드의 길이도 조감도와 비교해 조정했습니다.</p>
+ <p>그렇게 잡은 건물에 클럽의 이름을 걸었습니다. 왼쪽 돔 전광판에는 새싹이 난 야구공을, 오른쪽 긴 벽면에는 붉은 바탕의 한글 워드마크를 넣었습니다. 두 건물을 한눈에 담으면서도 어디에서 야구가 열리는지 먼저 알아볼 수 있도록 했습니다.</p>
+ <h2>같은 자리에서 본 네 계절</h2>
+ <p>모집글을 다시 올릴 때쯤이면 구장 앞 풍경도 바뀌어 있을 겁니다. 봄에는 화면 가장자리까지 벚꽃이 들어오고, 여름에는 가로수 그늘이 짙어집니다. 가을에는 길가가 붉게 물들고, 겨울에는 돔의 지붕을 따라 눈이 쌓입니다. 같은 계절의 낮과 밤을 나란히 놓았습니다.</p>
  ${group(1,2)}${group(3,4)}${group(5,6)}${group(7,8)}
- <h2>14번 헬멧과 새싹 야구공</h2><div class="cn-end">${group(9,10)}</div></article>
+ <h2>헬멧에 남긴 14번</h2><p>청라돔의 전광판을 채웠던 새싹이 이번에는 빨간 헬멧 위에 돋았습니다. 헬멧 뒤의 14번은 최정을 떠올릴 수 있도록 남긴 단서입니다. 모집 포스터에서는 야구공 위로 같은 싹이 올라옵니다. 그 아래에는 클럽대전 목표와 홈런레이스 성적, 공격 방식을 같은 크기의 세 줄로 정리했습니다.</p><div class="cn-end">${group(9,10)}</div><h2>다음 모집글을 올릴 때</h2><p>운영진이 매번 바꾸는 모집 인원은 본문에서 입력할 수 있게 했습니다. 게시판에 올린 메인과 모집 포스터를 생성기로 끌어오면 두 사진이 위아래로 이어집니다. 선택한 계절과 시간에 맞춰 본문의 장식과 문의 버튼 색도 함께 바뀝니다.</p></article>
  <section class="credits"><h2>제작 정보</h2><div><p>${esc(p.credits)}</p></div></section>`+projectNavigation(p)
 }
