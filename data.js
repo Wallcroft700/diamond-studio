@@ -77,3 +77,66 @@ Object.assign(DATA.images,{
 ["cw-main","cw-mask","cw-wall-a","cw-wall-b","cw-catch","cw-pov","cw-r36","cw-r50"].forEach(k=>DATA.imageSizes[k]=[800,1000]);
 DATA.thumbnails["cw-main"]="assets/cheolbyeok/thumb.webp";
 }
+
+if(!DATA.projects.some(p=>p.slug==="cheongna")){
+
+DATA.projects.push({
+  "slug": "cheongna",
+  "title": "청라식물원",
+  "year": 2026,
+  "completedDate": "2026-12-23",
+  "dateLabel": "제작 완료",
+  "dateStatus": "verified",
+  "cover": "cn-original",
+  "summary": "청라돔 9장면 · 14번 헬멧 · 모집 포스터",
+  "siteDescription": "벚꽃이 피고 눈이 쌓이는 청라돔. 같은 자리에서 바라본 네 계절의 낮과 밤.",
+  "overview": "야구장으로 가는 길에 계절을 담았습니다. 청라돔 앞 가로수와 광장, 해가 진 뒤 켜지는 조명을 따라가 보세요.",
+  "styles": [
+    "C",
+    "G",
+    "B"
+  ],
+  "formats": [
+    "01"
+  ],
+  "services": [
+    "Recruitment Campaign",
+    "Art Direction",
+    "사계절",
+    "청라돔"
+  ],
+  "gallery": [
+    "cn-original",
+    "cn-spring_day",
+    "cn-spring_night",
+    "cn-summer_day",
+    "cn-summer_night",
+    "cn-autumn_day",
+    "cn-autumn_night",
+    "cn-winter_day",
+    "cn-winter_night",
+    "cn-D4A",
+    "cn-E1N"
+  ],
+  "galleryCaptions": [
+    "청라돔 · 노을",
+    "봄 · 낮",
+    "봄 · 밤",
+    "여름 · 낮",
+    "여름 · 밤",
+    "가을 · 낮",
+    "가을 · 밤",
+    "겨울 · 낮",
+    "겨울 · 밤",
+    "14번 헬멧",
+    "새싹 야구공 · 모집 안내"
+  ],
+  "optional": [],
+  "avatars": [],
+  "brandAssets": [],
+  "colorSystem": [],
+  "credits": "이미지 생성 AI와 그래픽 편집으로 만든 비공식 팬메이드 작품입니다. 청라돔은 조감도를 참고해 재해석했으며, 모집 조건은 제작 당시 기준입니다."
+});
+DATA.projects.at(-1).gallery.forEach(k=>{DATA.images[k]="assets/cheongna/"+k.slice(3)+".webp";DATA.imageSizes[k]=[800,1000]});
+DATA.thumbnails["cn-original"]="assets/cheongna/thumb.webp";
+}
