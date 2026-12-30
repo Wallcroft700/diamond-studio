@@ -360,3 +360,148 @@ Object.assign(DATA.imageSizes,{
 });
 DATA.thumbnails["up-main"]="assets/upset/thumb.webp";
 }
+
+// CDA_019 OCEAN
+if(!DATA.projects.some(p=>p.slug==='ocean')){
+DATA.projects.push({
+  "slug": "ocean",
+  "title": "OCEAN · 오션",
+  "year": 2026,
+  "completedDate": "2026-12-30",
+  "dateLabel": "납품 완료",
+  "dateStatus": "verified",
+  "cover": "oc0",
+  "summary": "은실로 수놓은 바다와 수평선 위의 야구장",
+  "siteDescription": "유니폼의 월계수부터 해상 구장의 전광판까지, 오션의 세 가지 야구 풍경.",
+  "overview": "은빛 자수와 푸른 바다로 이어지는 야구 클럽의 모집 캠페인.",
+  "styles": [
+    "G",
+    "N",
+    "C"
+  ],
+  "formats": [
+    "02"
+  ],
+  "services": [
+    "Recruitment Campaign",
+    "Brand Identity",
+    "Club Avatar"
+  ],
+  "gallery": [
+    "oc0",
+    "oc1",
+    "oc2",
+    "oc3",
+    "oc4",
+    "oc5",
+    "oc6",
+    "oc7"
+  ],
+  "galleryCaptions": [
+    "월계수와 O",
+    "월계수 안의 모집 요건",
+    "유니폼 등번호",
+    "홈플레이트 문장",
+    "자수로 그린 다이아몬드",
+    "해상 구장",
+    "외야 전광판",
+    "홈플레이트에서 본 수평선"
+  ],
+  "optional": [],
+  "brandAssets": [
+    {
+      "label": "S3 원안",
+      "key": "oc8",
+      "note": "S3 원안"
+    },
+    {
+      "label": "S3 조정안",
+      "key": "oc9",
+      "note": "S3 조정안"
+    },
+    {
+      "label": "S1 원안",
+      "key": "oc10",
+      "note": "S1 원안"
+    },
+    {
+      "label": "S1 조정안",
+      "key": "oc11",
+      "note": "S1 조정안"
+    }
+  ],
+  "avatarTitle": "카카오톡 썸네일",
+  "avatarAltPrefix": "오션",
+  "colorSystem": [],
+  "credits": "이미지 생성 AI와 그래픽 편집으로 제작한 비공식 팬메이드 작품입니다. 모집 조건은 제작 당시 기준입니다.",
+  "avatars": [
+    {
+      "key": "oc12",
+      "label": "S3 원안 · 화이트"
+    },
+    {
+      "key": "oc13",
+      "label": "S3 조정안 · 화이트"
+    },
+    {
+      "key": "oc14",
+      "label": "S1 원안 · 화이트"
+    },
+    {
+      "key": "oc15",
+      "label": "S1 조정안 · 화이트"
+    },
+    {
+      "key": "oc16",
+      "label": "S3 원안 · 네이비"
+    },
+    {
+      "key": "oc17",
+      "label": "S3 조정안 · 네이비"
+    },
+    {
+      "key": "oc18",
+      "label": "S1 원안 · 네이비"
+    },
+    {
+      "key": "oc19",
+      "label": "S1 조정안 · 네이비"
+    },
+    {
+      "key": "oc20",
+      "label": "S3 원안 · 실버"
+    },
+    {
+      "key": "oc21",
+      "label": "S3 조정안 · 실버"
+    },
+    {
+      "key": "oc22",
+      "label": "S1 원안 · 실버"
+    },
+    {
+      "key": "oc23",
+      "label": "S1 조정안 · 실버"
+    },
+    {
+      "key": "oc24",
+      "label": "S3 원안 · 유니폼"
+    },
+    {
+      "key": "oc25",
+      "label": "S3 조정안 · 유니폼"
+    },
+    {
+      "key": "oc26",
+      "label": "S1 원안 · 유니폼"
+    },
+    {
+      "key": "oc27",
+      "label": "S1 조정안 · 유니폼"
+    }
+  ]
+});
+Object.assign(DATA.images,{"oc0":"assets/ocean/oc0.webp","oc1":"assets/ocean/oc1.webp","oc2":"assets/ocean/oc2.webp","oc3":"assets/ocean/oc3.webp","oc4":"assets/ocean/oc4.webp","oc5":"assets/ocean/oc5.webp","oc6":"assets/ocean/oc6.webp","oc7":"assets/ocean/oc7.webp","oc8":"assets/ocean/oc8.webp","oc9":"assets/ocean/oc9.webp","oc10":"assets/ocean/oc10.webp","oc11":"assets/ocean/oc11.webp","oc12":"assets/ocean/oc12.webp","oc13":"assets/ocean/oc13.webp","oc14":"assets/ocean/oc14.webp","oc15":"assets/ocean/oc15.webp","oc16":"assets/ocean/oc16.webp","oc17":"assets/ocean/oc17.webp","oc18":"assets/ocean/oc18.webp","oc19":"assets/ocean/oc19.webp","oc20":"assets/ocean/oc20.webp","oc21":"assets/ocean/oc21.webp","oc22":"assets/ocean/oc22.webp","oc23":"assets/ocean/oc23.webp","oc24":"assets/ocean/oc24.webp","oc25":"assets/ocean/oc25.webp","oc26":"assets/ocean/oc26.webp","oc27":"assets/ocean/oc27.webp"});
+Object.assign(DATA.imageSizes,{"oc0":[800,1200],"oc1":[800,1200],"oc2":[800,1200],"oc3":[800,1200],"oc4":[800,1200],"oc5":[800,1200],"oc6":[800,1200],"oc7":[800,1200],"oc8":[480,413],"oc9":[480,480],"oc10":[480,504],"oc11":[480,480],"oc12":[480,480],"oc13":[480,480],"oc14":[480,480],"oc15":[480,480],"oc16":[480,480],"oc17":[480,480],"oc18":[480,480],"oc19":[480,480],"oc20":[480,480],"oc21":[480,480],"oc22":[480,480],"oc23":[480,480],"oc24":[480,480],"oc25":[480,480],"oc26":[480,480],"oc27":[480,480]});
+DATA.thumbnails.oc0="assets/ocean/thumb.webp";
+}
