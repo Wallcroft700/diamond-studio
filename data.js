@@ -140,3 +140,223 @@ DATA.projects.push({
 DATA.projects.at(-1).gallery.forEach(k=>{DATA.images[k]="assets/cheongna/"+k.slice(3)+".webp";DATA.imageSizes[k]=[800,1000]});
 DATA.thumbnails["cn-original"]="assets/cheongna/thumb.webp";
 }
+
+
+// CDA_018 — UPSET. Final delivery assets only.
+if (!DATA.projects.some(p=>p.slug==="upset")) {
+DATA.projects.push({
+  "slug": "upset",
+  "title": "UPSET · 업셋",
+  "year": 2026,
+  "completedDate": "2026-12-24",
+  "dateLabel": "납품 완료",
+  "dateStatus": "verified",
+  "cover": "up-main",
+  "summary": "야간 경기장 · 역전의 환호 · S3 브랜드 아이덴티티",
+  "siteDescription": "언더독이 해낸 역전의 순간, 경기장 전체를 뒤집는 형광 라임의 에너지.",
+  "overview": "승리를 예감하지 못했던 관중과 선수들이 하나의 순간을 함께 맞이한다.",
+  "styles": [
+    "D",
+    "C"
+  ],
+  "formats": [
+    "02",
+    "01"
+  ],
+  "services": [
+    "Recruitment Campaign",
+    "Street Sports",
+    "Brand Identity",
+    "Club Avatar"
+  ],
+  "gallery": [
+    "up-main",
+    "up-b4-2",
+    "up-d1",
+    "up-d2",
+    "up-d4",
+    "up-c"
+  ],
+  "galleryCaptions": [
+    "메인 포스터 · 라임 영문",
+    "응원 깃발 · B4-2",
+    "경기장 입구 · D1",
+    "관중석 입장 동선 · D2",
+    "그라운드 측 통로 · D4",
+    "야구공 · C"
+  ],
+  "optional": [],
+  "avatars": [
+    {
+      "key": "up-av-a-lime",
+      "label": "오리지널 · 라임"
+    },
+    {
+      "key": "up-av-a-blue",
+      "label": "오리지널 · 블루"
+    },
+    {
+      "key": "up-av-a-ivory",
+      "label": "오리지널 · 아이보리"
+    },
+    {
+      "key": "up-av-b-lime",
+      "label": "스트리트 · 라임"
+    },
+    {
+      "key": "up-av-b-blue",
+      "label": "스트리트 · 블루"
+    },
+    {
+      "key": "up-av-b-mono",
+      "label": "스트리트 · 모노크롬"
+    },
+    {
+      "key": "up-av-c-lime-metal",
+      "label": "메탈 · 라임"
+    },
+    {
+      "key": "up-av-c-blue-metal",
+      "label": "메탈 · 블루"
+    },
+    {
+      "key": "up-av-c-silver",
+      "label": "메탈 · 실버 크롬"
+    },
+    {
+      "key": "up-av-extra-dark",
+      "label": "추가 · 다크"
+    },
+    {
+      "key": "up-av-extra-blue-dark",
+      "label": "추가 · 블루 다크"
+    },
+    {
+      "key": "up-av-extra-street",
+      "label": "추가 · 스트리트"
+    }
+  ],
+  "avatarTitle": "카카오톡 썸네일",
+  "avatarAltPrefix": "UPSET S3",
+  "avatarNote": "S3 심볼의 윤곽을 유지한 3개 에디션 × 3색과 추가 컬러 3종.",
+  "brandAssets": [
+    {
+      "key": "up-symbol",
+      "label": "S3 심볼",
+      "note": "S3 심볼"
+    },
+    {
+      "key": "up-wordmark",
+      "label": "UPSET 워드마크",
+      "note": "UPSET 워드마크"
+    }
+  ],
+  "colorSystem": [],
+  "credits": "이미지 생성 AI와 그래픽 편집으로 제작한 비공식 팬메이드 작품입니다. 모집 문구는 제작 당시 기준이며, 전시된 모집 포스터는 납품 선택지입니다."
+});
+Object.assign(DATA.images,{
+  "up-main": "assets/upset/main.webp",
+  "up-b4-2": "assets/upset/b4-2.webp",
+  "up-d1": "assets/upset/d1.webp",
+  "up-d2": "assets/upset/d2.webp",
+  "up-d4": "assets/upset/d4.webp",
+  "up-c": "assets/upset/c.webp",
+  "up-av-a-lime": "assets/upset/av-a-lime.webp",
+  "up-av-a-blue": "assets/upset/av-a-blue.webp",
+  "up-av-a-ivory": "assets/upset/av-a-ivory.webp",
+  "up-av-b-lime": "assets/upset/av-b-lime.webp",
+  "up-av-b-blue": "assets/upset/av-b-blue.webp",
+  "up-av-b-mono": "assets/upset/av-b-mono.webp",
+  "up-av-c-lime-metal": "assets/upset/av-c-lime-metal.webp",
+  "up-av-c-blue-metal": "assets/upset/av-c-blue-metal.webp",
+  "up-av-c-silver": "assets/upset/av-c-silver.webp",
+  "up-av-extra-dark": "assets/upset/av-extra-dark.webp",
+  "up-av-extra-blue-dark": "assets/upset/av-extra-blue-dark.webp",
+  "up-av-extra-street": "assets/upset/av-extra-street.webp",
+  "up-symbol": "assets/upset/symbol.webp",
+  "up-wordmark": "assets/upset/wordmark.webp"
+});
+Object.assign(DATA.imageSizes,{
+  "up-main": [
+    800,
+    1000
+  ],
+  "up-b4-2": [
+    800,
+    1000
+  ],
+  "up-d1": [
+    800,
+    1000
+  ],
+  "up-d2": [
+    800,
+    1000
+  ],
+  "up-d4": [
+    800,
+    1000
+  ],
+  "up-c": [
+    800,
+    1000
+  ],
+  "up-av-a-lime": [
+    640,
+    640
+  ],
+  "up-av-a-blue": [
+    640,
+    640
+  ],
+  "up-av-a-ivory": [
+    640,
+    640
+  ],
+  "up-av-b-lime": [
+    640,
+    640
+  ],
+  "up-av-b-blue": [
+    640,
+    640
+  ],
+  "up-av-b-mono": [
+    640,
+    640
+  ],
+  "up-av-c-lime-metal": [
+    640,
+    640
+  ],
+  "up-av-c-blue-metal": [
+    640,
+    640
+  ],
+  "up-av-c-silver": [
+    640,
+    640
+  ],
+  "up-av-extra-dark": [
+    640,
+    640
+  ],
+  "up-av-extra-blue-dark": [
+    640,
+    640
+  ],
+  "up-av-extra-street": [
+    640,
+    640
+  ],
+  "up-symbol": [
+    2048,
+    2048
+  ],
+  "up-wordmark": [
+    2382,
+    510
+  ]
+});
+DATA.thumbnails["up-main"]="assets/upset/thumb.webp";
+}
